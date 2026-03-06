@@ -2,6 +2,8 @@
   "projectId": "39fbf524-d636-4cd2-82bb-0fb793165db2",
   "createdAt": 1772806224252,
   "version": "1.0",
-  "startupCommands": [],
+  "startupCommands": [
+    "npm install; npm run dev -- --host 0.0.0.0 --port 5173"
+  ],
   "templateId": "any"
 }
